@@ -1,0 +1,3 @@
+method,holdout_mape_pct,chosen
+last-28-day weekday average,3.6965893656227147,True
+log trend + weekday,4.400721949023867,False

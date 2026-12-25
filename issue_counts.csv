@@ -1,0 +1,11 @@
+,rows
+utc_rows,102224
+city_variant_rows,102359
+test_rows_raw,917
+test_rows_after_dedup,900
+refund_rows_raw,10128
+cancelled_rows_raw,8793
+dup_delivered,3477
+dup_exact,1133
+date_changed_by_utc_fix,10423
+night_flag_wrong_without_fix,17710
